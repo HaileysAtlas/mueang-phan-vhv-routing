@@ -1,0 +1,22 @@
+volunteer,best_visit_order,assignment_objective_m,round_trip_route_m
+Volunteer 1,Patient 3 > Patient 7 > Patient 11 > Patient 2 > Patient 1,6405.58,6759.72
+Volunteer 2,Patient 6 > Patient 4 > Patient 5 > Patient 100 > Patient 8,4269.2,4659.0
+Volunteer 4,Patient 22 > Patient 19 > Patient 21 > Patient 20 > Patient 23,2640.5,3474.58
+Volunteer 6,Patient 15 > Patient 55 > Patient 51 > Patient 52 > Patient 54,2128.26,2148.2
+Volunteer 7,Patient 17 > Patient 12 > Patient 18 > Patient 53 > Patient 37,2475.02,3381.26
+Volunteer 8,Patient 39 > Patient 38 > Patient 36 > Patient 40 > Patient 42,1820.4,2016.86
+Volunteer 9,Patient 30 > Patient 33 > Patient 34 > Patient 31 > Patient 32,1284.09,1582.41
+Volunteer 10,Patient 43 > Patient 44 > Patient 41 > Patient 45 > Patient 80,1654.63,2209.94
+Volunteer 11,Patient 35 > Patient 79 > Patient 78 > Patient 82 > Patient 81,1628.19,1699.81
+Volunteer 12,Patient 48 > Patient 50 > Patient 47 > Patient 46 > Patient 49,1425.92,1514.58
+Volunteer 13,Patient 57 > Patient 56 > Patient 59 > Patient 60 > Patient 58,1094.92,1002.64
+Volunteer 14,Patient 25 > Patient 26 > Patient 24 > Patient 28 > Patient 27,1248.78,1682.15
+Volunteer 16,Patient 62 > Patient 61 > Patient 65 > Patient 64 > Patient 63,1222.63,969.47
+Volunteer 17,Patient 68 > Patient 69 > Patient 70 > Patient 66 > Patient 67,1335.02,1300.67
+Volunteer 19,Patient 91 > Patient 93 > Patient 92 > Patient 90 > Patient 94,2791.1,2131.97
+Volunteer 20,Patient 89 > Patient 98 > Patient 97 > Patient 99 > Patient 96,3121.94,3089.65
+Volunteer 21,Patient 85 > Patient 86 > Patient 87 > Patient 95 > Patient 88,3498.41,4936.65
+Volunteer 22,Patient 77 > Patient 75 > Patient 76 > Patient 83 > Patient 84,6999.11,6740.11
+Volunteer 23,Patient 29 > Patient 73 > Patient 74 > Patient 71 > Patient 72,5326.8,5979.84
+Volunteer 24,Patient 10 > Patient 13 > Patient 16 > Patient 14 > Patient 9,6321.24,5377.79
+TOTAL,,58691.73,62657.28

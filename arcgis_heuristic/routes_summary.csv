@@ -1,0 +1,21 @@
+route,volunteer,order_count,total_distance_m,total_travel_time_min,cost_per_unit_time,cost_per_unit_distance,max_order_count
+Route1,Volunteer 1,5,6681.98,9.13,1.0,0.0,5
+Route2,Volunteer 2,5,4286.76,5.58,1.0,0.0,5
+Route3,Volunteer 4,5,3474.63,5.0,1.0,0.0,5
+Route4,Volunteer 6,5,2431.54,3.23,1.0,0.0,5
+Route5,Volunteer 7,5,5522.6,5.25,1.0,0.0,5
+Route6,Volunteer 8,5,1552.76,2.9,1.0,0.0,5
+Route7,Volunteer 9,5,2146.93,3.38,1.0,0.0,5
+Route8,Volunteer 10,5,1391.63,2.17,1.0,0.0,5
+Route9,Volunteer 11,5,1452.13,2.32,1.0,0.0,5
+Route10,Volunteer 12,5,1514.52,2.15,1.0,0.0,5
+Route11,Volunteer 13,5,1003.01,1.55,1.0,0.0,5
+Route12,Volunteer 14,5,1987.85,3.83,1.0,0.0,5
+Route13,Volunteer 16,5,5690.0,7.37,1.0,0.0,5
+Route14,Volunteer 17,5,1301.02,2.08,1.0,0.0,5
+Route15,Volunteer 19,5,1654.23,2.71,1.0,0.0,5
+Route16,Volunteer 20,5,3893.14,8.17,1.0,0.0,5
+Route17,Volunteer 21,5,4936.71,11.04,1.0,0.0,5
+Route18,Volunteer 22,5,11815.21,19.56,1.0,0.0,5
+Route19,Volunteer 23,5,7682.88,10.28,1.0,0.0,5
+Route20,Volunteer 24,5,9242.3,10.65,1.0,0.0,5
